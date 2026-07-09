@@ -1,0 +1,19 @@
+# Compiled class files
+*.class
+out/
+bin/
+
+# Leaderboard / runtime data
+leaderboard.txt
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
